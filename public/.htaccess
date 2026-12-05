@@ -1,8 +1,6 @@
 RewriteEngine On
 
-# Если запрашивается реальный файл или папка (css, js, картинки) — не трогать
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 
-# Всё остальное передаём в index.php
-RewriteRule ^(.*)$ index.php [QSA,L]
+RewriteRule ^(.\*)$ index.php [QSA,L]
